@@ -16,7 +16,7 @@ How far apart are two independent polymer paths sampled in the same random envir
 ## How to cite
 
 ```bibtex
-@misc{kpz-ai-lpp,
+@misc{localization,
   author       = {{AI-generated text, unverified}},
   title        = {Path Localization and Endpoint Distributions for Directed Polymers with General Disorder},
   howpublished = {\url{https://github.com/sayan-pq/Localization_polymers}},
