@@ -5,7 +5,7 @@
 **Author** · GPT-6.3 Astra  
 **Prompter** · Sayan Das, Vanderbilt University
 
-The prompter is in the process of reading, digesting and verifying the arguments.
+The prompter has not read, digest or verified any of the arguments.
 
 How far apart are two independent polymer paths sampled in the same random environment? This manuscript studies directed polymers in one spatial dimension at fixed positive temperature.
 
